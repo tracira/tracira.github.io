@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration of a virtual window placed on a room wall">
+  <rect width="800" height="500" fill="#d9d4cb"/>
+  <path d="M0 390h800v110H0z" fill="#a78d6f"/>
+  <path d="M0 390h800" stroke="#8a735a" stroke-width="4"/>
+  <rect x="220" y="70" width="420" height="270" fill="#8ecdf2"/>
+  <circle cx="560" cy="135" r="34" fill="#fde68a"/>
+  <path d="M220 340l130-160 95 110 80-90 115 140z" fill="#5b8c6e"/><path d="M220 340c100-60 210-40 420 0z" fill="#3f6f55"/>
+  <rect x="220" y="70" width="420" height="270" fill="none" stroke="#fff" stroke-width="12"/><path d="M430 70v270" stroke="#fff" stroke-width="8"/>
+  <g fill="#22d3ee"><circle cx="220" cy="70" r="13"/><circle cx="640" cy="70" r="13"/><circle cx="220" cy="340" r="13"/><circle cx="640" cy="340" r="13"/></g>
+  <path d="M95 430L220 340" stroke="#22d3ee" stroke-width="6" stroke-linecap="round"/>
+  <g transform="rotate(54 75 444)"><rect x="55" y="432" width="40" height="75" rx="18" fill="#334155"/><circle cx="75" cy="436" r="27" fill="none" stroke="#334155" stroke-width="10"/></g>
+  <rect x="680" y="280" width="70" height="110" rx="6" fill="#8b7b69"/><circle cx="715" cy="250" r="44" fill="#4d7c5b"/>
+</svg>

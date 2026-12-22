@@ -1,0 +1,9 @@
+<article class="project-card">
+<a class="project-card__cover" href="{{ post.url | prepend: base_path }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | prepend: base_path }}" alt="" loading="lazy"></a>
+<div class="project-card__body">
+<h3 class="project-card__title"><a href="{{ post.url | prepend: base_path }}">{{ post.title }}</a></h3>
+<p class="project-card__summary">{{ post.excerpt | markdownify | strip_html | strip }}</p>
+<ul class="project-card__tags">{% for tag in post.tech %}<li>{{ tag }}</li>{% endfor %}</ul>
+{% if post.links %}<p class="project-card__links">{% for link in post.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}</p>{% endif %}
+</div>
+</article>

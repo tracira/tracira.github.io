@@ -7,12 +7,12 @@ author_profile: true
 
 {% include base_path %}
 
-
 {% for category in site.portfolio_category %}
-  <h2>{{ category[1].title }}</h2><hr />
-  {% assign projects = site.portfolio | where: "category", category[0] %}
-  {% for post in projects %}
-    {% include archive-single.html %}
-  {% endfor %}
+<h2>{{ category[1].title }}</h2>
+<div class="project-grid">
+{% assign projects = site.portfolio | where: "category", category[0] %}
+{% for post in projects %}
+{% include project-card.html %}
 {% endfor %}
-
+</div>
+{% endfor %}

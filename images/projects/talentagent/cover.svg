@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Job postings turned into embeddings and stored in pgvector">
+  <rect width="800" height="500" fill="#172033"/>
+  <g fill="#e2e8f0">
+    <rect x="50" y="95" width="170" height="85" rx="10"/><rect x="50" y="208" width="170" height="85" rx="10"/><rect x="50" y="321" width="170" height="85" rx="10"/>
+  </g>
+  <g fill="#64748b">
+    <path d="M68 115h100v12H68zM68 140h134v8H68zM68 156h120v8H68zM68 228h120v12H68zM68 253h134v8H68zM68 269h90v8H68zM68 341h80v12H68zM68 366h134v8H68zM68 382h110v8H68z"/>
+  </g>
+  <g stroke="#a5b4fc" stroke-width="6" fill="none"><path d="M240 250h60M286 236l16 14-16 14"/><path d="M530 250h60M576 236l16 14-16 14"/></g>
+  <circle cx="415" cy="250" r="105" fill="#1e293b" stroke="#475569" stroke-width="3"/>
+  <g fill="#38bdf8"><circle cx="370" cy="205" r="11"/><circle cx="398" cy="188" r="9"/><circle cx="388" cy="225" r="8"/></g>
+  <g fill="#f472b6"><circle cx="462" cy="232" r="11"/><circle cx="478" cy="262" r="9"/><circle cx="445" cy="255" r="8"/></g>
+  <g fill="#4ade80"><circle cx="380" cy="305" r="10"/><circle cx="412" cy="318" r="9"/><circle cx="398" cy="285" r="8"/></g>
+  <g fill="#6366f1"><path d="M615 185v130c0 16 30 29 67 29s67-13 67-29V185z"/><ellipse cx="682" cy="185" rx="67" ry="29" fill="#818cf8"/></g>
+  <g fill="none" stroke="#c7d2fe" stroke-width="4"><path d="M615 230c0 16 30 29 67 29s67-13 67-29M615 275c0 16 30 29 67 29s67-13 67-29"/></g>
+  <g font-family="Helvetica,Arial,sans-serif" font-size="28" text-anchor="middle" fill="#cbd5e1">
+    <text x="135" y="455">Job postings</text><text x="415" y="455">Embeddings</text><text x="682" y="455">pgvector</text>
+  </g>
+</svg>

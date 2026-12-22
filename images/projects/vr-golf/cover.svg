@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration of a mini golf track laid out in a room">
+  <rect width="800" height="500" fill="#cfe8f7"/>
+  <path d="M0 250h800v250H0z" fill="#c8b59a"/>
+  <g stroke="#7b93a8" stroke-width="3" stroke-dasharray="10 9" fill="none"><path d="M110 60h580v190H110zM110 250L0 340M690 250l110 90M110 60L0 0M690 60L800 0"/></g>
+  <path d="M90 440C220 440 230 330 390 335s170 70 290 20l-50-75c-70 35-140-20-250-15S210 370 90 370z" fill="#3fae5a" stroke="#8b8f94" stroke-width="12" stroke-linejoin="round"/>
+  <ellipse cx="615" cy="325" rx="24" ry="10" fill="#1f2937"/>
+  <path d="M615 325V150" stroke="#374151" stroke-width="7"/><path d="M618 152l88 26-88 28z" fill="#ef4444"/>
+  <circle cx="175" cy="400" r="17" fill="#fff" stroke="#9ca3af" stroke-width="3"/>
+  <path d="M60 190l85 200" stroke="#475569" stroke-width="10" stroke-linecap="round"/><path d="M135 388h38v22h-32z" fill="#334155"/>
+  <path d="M195 385c60-70 110-55 150-45" stroke="#fff" stroke-width="5" stroke-dasharray="3 14" stroke-linecap="round" fill="none"/>
+</svg>

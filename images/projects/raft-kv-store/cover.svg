@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Raft cluster: a leader replicating its log to two followers">
+  <rect width="800" height="500" fill="#1f2a37"/>
+  <g stroke="#7dd3fc" stroke-width="5" fill="none" marker-end="url(#a)">
+    <path d="M365 190 L255 310"/><path d="M435 190 L545 310"/><path d="M170 125 L285 125"/>
+  </g>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7dd3fc"/></marker></defs>
+  <g font-family="Helvetica,Arial,sans-serif" font-size="30" text-anchor="middle" fill="#fff">
+    <rect x="40" y="90" width="120" height="70" rx="12" fill="#334155"/><text x="100" y="136">Client</text>
+    <rect x="300" y="60" width="200" height="130" rx="14" fill="#0284c7"/><text x="400" y="108">Leader</text>
+    <rect x="100" y="320" width="200" height="130" rx="14" fill="#334155"/><text x="200" y="368">Follower</text>
+    <rect x="500" y="320" width="200" height="130" rx="14" fill="#334155"/><text x="600" y="368">Follower</text>
+  </g>
+  <g fill="#bbf7d0">
+    <path d="M322 135h28v30h-28zM355 135h28v30h-28zM388 135h28v30h-28zM421 135h28v30h-28z"/>
+    <path d="M122 395h28v30h-28zM155 395h28v30h-28zM188 395h28v30h-28zM221 395h28v30h-28z"/>
+    <path d="M522 395h28v30h-28zM555 395h28v30h-28zM588 395h28v30h-28z"/>
+  </g>
+  <g fill="none" stroke="#bbf7d0" stroke-width="3" stroke-dasharray="6 4">
+    <path d="M454 135h28v30h-28z"/><path d="M254 395h28v30h-28z"/><path d="M621 395h28v30h-28z"/>
+  </g>
+</svg>
