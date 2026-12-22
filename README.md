@@ -10,7 +10,7 @@ Source of <https://tracira.github.io>, built with the [Academic Pages](https://g
 | Header menu | `_data/navigation.yml` |
 | Home page | `_pages/about.md` |
 | Resume | `_pages/resume.md` |
-| Projects (each needs a `category` listed under `portfolio_category` in `_config.yml`) | `_portfolio/` |
+| Projects (each needs a `category` listed under `portfolio_category` in `_config.yml`; `image`, `tech` and `links` fill in its card; pictures go in `images/projects/`) | `_portfolio/` |
 | Publications | `_publications/` |
 
 To add a photo, put it in `images/` and set `author.avatar` in `_config.yml` to the file name.
