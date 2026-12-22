@@ -9,7 +9,7 @@ Source of <https://tracira.github.io>, built with the [Academic Pages](https://g
 | Name, sidebar, contact links | `_config.yml` |
 | Header menu | `_data/navigation.yml` |
 | Home page | `_pages/about.md` |
-| CV | `_pages/cv.md` |
+| Resume | `_pages/resume.md` |
 | Projects (each needs a `category` listed under `portfolio_category` in `_config.yml`) | `_portfolio/` |
 | Publications | `_publications/` |
 

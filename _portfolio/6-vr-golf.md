@@ -15,4 +15,4 @@ A mini golf game switchable between VR and MR, developed during my game developm
 * **Sandbox mode:** build custom golf tracks from track pieces and modules, then play them with physics
 * **Level mode:** predefined golf tracks for standard play
 
-My work on the project is summarized in my [CV](/cv/). Video and implementation details are confidential.
+My work on the project is summarized in my [resume](/resume/). Video and implementation details are confidential.
