@@ -27,4 +27,10 @@ A mini golf game switchable between VR and MR, with mechanics similar to Walkabo
 * Profiled frame bottlenecks and reduced frame congestion at peak load in the MR modes
 * Iterated on game feel, difficulty and controls with designers and testers in Agile sprints
 
-*Screenshots and video are not shown because of confidentiality.*
+## Reference video
+
+Footage of the project itself is confidential. This review of Walkabout Mini Golf, a commercial game by another studio, shows the kind of experience it is similar to. It is not my work.
+
+{% include video-embed.html id="kdhcdAkITI4" start="330" title="Reference: Walkabout Mini Golf review by VoodooDE VR" %}
+
+*Video by VoodooDE VR.*

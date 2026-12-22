@@ -20,4 +20,14 @@ A spatially aware virtual window system built during my game development interns
 * Show 3D virtual scenes inside each window and switch between them
 * Use stencil masks so the windows look like part of the real room
 
-*Screenshots and video are not shown because of confidentiality.*
+## Reference videos
+
+Footage of the demo itself is confidential. These tutorials by other creators show a similar portal effect. They are not my work. My demo could also switch between virtual scenes and place the window on both floors and walls.
+
+{% include video-embed.html id="BXLRprBFfNo" title="Reference: Portal effect tutorial by Valem Tutorials" %}
+
+*Video by Valem Tutorials.*
+
+{% include video-embed.html id="r9U0EcQLnac" start="321" title="Reference: Mixed reality portal tutorial by immersive insiders" %}
+
+*Video by immersive insiders.*
