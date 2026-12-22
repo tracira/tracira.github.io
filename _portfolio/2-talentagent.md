@@ -1,6 +1,7 @@
 ---
 title: "TalentAgent: Semantic Job Matching Engine"
 collection: portfolio
+category: systems
 permalink: /portfolio/talentagent/
 excerpt: "A semantic job matching engine, in progress. [Code on GitHub](https://github.com/tracira/TalentAgent)"
 ---

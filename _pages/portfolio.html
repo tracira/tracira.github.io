@@ -8,7 +8,11 @@ author_profile: true
 {% include base_path %}
 
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
+{% for category in site.portfolio_category %}
+  <h2>{{ category[1].title }}</h2><hr />
+  {% assign projects = site.portfolio | where: "category", category[0] %}
+  {% for post in projects %}
+    {% include archive-single.html %}
+  {% endfor %}
 {% endfor %}
 

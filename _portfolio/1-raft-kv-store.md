@@ -1,6 +1,7 @@
 ---
 title: "Distributed Key-Value Store"
 collection: portfolio
+category: systems
 permalink: /portfolio/raft-kv-store/
 excerpt: "A Raft-based key-value store in C++20. [Code on GitHub](https://github.com/tracira/raft-kv-store)"
 ---

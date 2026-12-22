@@ -1,6 +1,7 @@
 ---
 title: "Spatial Virtual Window (Internship Demo at Veer VR)"
 collection: portfolio
+category: internship
 permalink: /portfolio/spatial-window/
 excerpt: "A mixed reality demo that places virtual windows on real walls and floors."
 ---

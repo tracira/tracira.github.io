@@ -1,6 +1,7 @@
 ---
 title: "VR/MR Mini Golf (Internship at Veer VR)"
 collection: portfolio
+category: internship
 permalink: /portfolio/vr-golf/
 excerpt: "A golf game that switches between VR and mixed reality, with custom track building."
 ---

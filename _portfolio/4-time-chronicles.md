@@ -1,6 +1,7 @@
 ---
 title: "The Time Chronicles: Paradox Quests"
 collection: portfolio
+category: xr-games
 permalink: /portfolio/time-chronicles/
 excerpt: "A mixed reality educational treasure hunt with an LLM-based virtual agent. Team lead of five."
 ---

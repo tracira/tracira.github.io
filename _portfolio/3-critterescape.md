@@ -1,6 +1,7 @@
 ---
 title: "CritterEscape: A Multiplayer STEM Educational Game in AR"
 collection: portfolio
+category: xr-games
 permalink: /portfolio/critterescape/
 excerpt: "A two-player escape-room game for STEM learning, rebuilt from VR into AR and studied in two co-first-author papers. [Code on GitHub](https://github.com/tracira/CritterEscape)"
 ---

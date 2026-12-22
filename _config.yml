@@ -31,6 +31,15 @@ publication_category:
   conferences:
     title: 'Conference Publications'
 
+# Headings on the Projects page, in this order
+portfolio_category:
+  systems:
+    title: 'Systems & Backend'
+  xr-games:
+    title: 'XR & Games'
+  internship:
+    title: 'Internship Projects'
+
 # Site Settings
 teaser                   :
 breadcrumbs              : false
