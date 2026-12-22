@@ -195,6 +195,7 @@
 }
 
 .sidebar .author__desktop {
+  white-space: normal; // long institution names wrap instead of being cut off
   display: none;
   @media screen and (min-width: 1024px) {
     display: block;
