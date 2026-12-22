@@ -1,0 +1,11 @@
+# Header links, in order. The site title on the left links to the home page.
+
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Projects"
+    url: /portfolio/
+
+  - title: "CV"
+    url: /cv/
