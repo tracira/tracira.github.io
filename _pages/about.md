@@ -11,4 +11,4 @@ I am a Master of Computer Science student at the University of Illinois Urbana-C
 
 I have interned as a backend developer at Hefei Xinda Rui Technology (summer 2026) and as a game developer at Veer VR (summer 2025).
 
-You can find more in my [resume](/resume/), [projects](/portfolio/), and [publications](/publications/).
+You can find more in my [resume](/files/Guoyueyang_Cheng_Resume.pdf){:download=""}, [projects](/portfolio/), and [publications](/publications/).
