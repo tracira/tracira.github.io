@@ -13,7 +13,7 @@ repository               : "tracira/tracira.github.io"
 
 # Sidebar. A blank field is not shown.
 author:
-  avatar           : # filename in /images/, e.g. "profile.jpg"
+  avatar           : "profile.jpg" # filename in /images/
   name             : "Guoyueyang (Tracer) Cheng"
   pronouns         :
   bio              : "Master of Computer Science student at UIUC"
