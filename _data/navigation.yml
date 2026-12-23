@@ -1,6 +1,9 @@
 # Header links, in order. The site title on the left links to the home page.
 
 main:
+  - title: "Experience"
+    url: /experience/
+
   - title: "Projects"
     url: /portfolio/
 

@@ -11,6 +11,7 @@ Source of <https://tracira.github.io>, built with the [Academic Pages](https://g
 | Home page | `_pages/about.md` |
 | Resume (the header link downloads it) | `files/Guoyueyang_Cheng_Resume.pdf` |
 | Projects (each needs a `category` listed under `portfolio_category` in `_config.yml`; `image`, `tech` and `links` fill in its card; pictures go in `images/projects/`) | `_portfolio/` |
+| Experience (`projects` links an entry to pages in `_portfolio/`) | `_data/experience.yml` |
 | Publications | `_publications/` |
 
 To add a photo, put it in `images/` and set `author.avatar` in `_config.yml` to the file name.

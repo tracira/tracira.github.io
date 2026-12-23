@@ -1,0 +1,27 @@
+---
+layout: archive
+title: "Experience"
+permalink: /experience/
+author_profile: true
+---
+
+{% include base_path %}
+
+<div class="experience-list">
+{% for job in site.data.experience %}
+<article class="experience">
+<header class="experience__header">
+<h2 class="experience__title">{{ job.title }}</h2>
+<span class="experience__dates">{{ job.dates }}</span>
+</header>
+<p class="experience__org"><strong>{{ job.org }}</strong>{% if job.type %} · {{ job.type }}{% endif %} · {{ job.location }}</p>
+{% if job.bullets %}<ul class="experience__bullets">{% for bullet in job.bullets %}<li>{{ bullet }}</li>{% endfor %}</ul>{% endif %}
+{% if job.tech %}<ul class="experience__tags">{% for tag in job.tech %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}
+{% if job.projects %}<div class="experience__projects">
+{% for link in job.projects %}{% assign project = site.portfolio | where: "permalink", link | first %}
+<a class="experience__project" href="{{ project.url | prepend: base_path }}">{% if project.image %}<img src="{{ project.image | prepend: base_path }}" alt="" loading="lazy">{% endif %}<span>{{ project.title | split: " (" | first }} →</span></a>
+{% endfor %}
+</div>{% endif %}
+</article>
+{% endfor %}
+</div>

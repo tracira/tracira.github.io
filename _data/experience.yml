@@ -1,0 +1,57 @@
+# Experience page entries, newest start date first.
+# `projects` lists the permalinks of pages in _portfolio/ to link to.
+
+- title: "Software Engineer Intern, Backend Dev"
+  org: "Hefei Xinda Rui Technology"
+  location: "Hefei, China"
+  dates: "Jun. 2026 – Aug. 2026"
+  bullets:
+    - "Built ride-sharing publisher modules with Spring Cloud, MyBatis-Plus and MySQL, deployed on Alibaba Cloud, with an MVP initially designed to serve 20,000 active users"
+    - "Automated vehicle-document and route entry during driver onboarding with Baidu AI OCR and map APIs, reducing entry time to 10 s per vehicle"
+    - "Implemented ride requests over RabbitMQ with time-based expiration and rollback, automatically cancelling about 50 stale ride invitations per day"
+    - "Built a WebSocket messaging service for coordinating trips, delivering messages in under 100 ms at 100 concurrent users"
+    - "Extended the JUnit and Mockito tests to the new publisher module, reaching 90% coverage"
+  tech: [Java, Spring Cloud, MyBatis-Plus, MySQL, RabbitMQ, WebSocket, Baidu AI OCR]
+
+- title: "Software Engineer Intern, Game Dev"
+  org: "Veer VR"
+  location: "Shenzhen, China"
+  dates: "Jun. 2025 – Aug. 2025"
+  bullets:
+    - "Built VR golf mechanics in Unity/C#: club adjustment, ball physics and procedural hole generation"
+    - "Fixed a production issue where high-speed shots got past collision detection"
+    - "Built a snap system that saves layouts as JSON and streams them on demand with Addressables"
+    - "Profiled frame bottlenecks and reduced frame congestion at peak load in the MR modes"
+  tech: [Unity, C#, OpenXR, Addressables, CCD]
+  projects:
+    - /portfolio/vr-golf/
+    - /portfolio/spatial-window/
+
+- title: "Research Assistant"
+  org: "School of Computer Science, University of Nottingham"
+  location: "Ningbo, China"
+  dates: "Oct. 2024 – Oct. 2025"
+
+- title: "Research Consultant"
+  org: "WorldQuant"
+  type: "Part-time"
+  location: "Remote"
+  dates: "Oct. 2024 – May 2025"
+
+- title: "Research Assistant"
+  org: "University of Nottingham Ningbo China"
+  location: "Ningbo, China"
+  dates: "Sep. 2024 – May 2025"
+  bullets:
+    - "Built an automated data collection pipeline with Python and Selenium, gathering information on over 500 economics faculty from Google Scholar and CNKI"
+  tech: [Python, Selenium]
+
+- title: "2D Game Developer"
+  org: "National University of Singapore"
+  location: "Singapore"
+  dates: "Jul. 2024"
+  bullets:
+    - "Built the cooperative puzzle game Black and White with a team of four in 14 days, at the School of Computing summer workshop on 2D game development supervised by Prof. Kelvin Sung"
+  tech: [Unity 2D, WebGL]
+  projects:
+    - /portfolio/black-and-white/
