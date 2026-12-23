@@ -41,6 +41,8 @@
 
   p.experience__org { margin: 0.2em 0 0.5em; font-size: 0.8em; }
 
+  p.experience__note { margin: -0.2em 0 0.5em; font-size: 0.75em; font-style: italic; }
+
   ul.experience__bullets {
     margin: 0 0 0.6em;
     font-size: 0.8em;
@@ -84,6 +86,8 @@
     transition: box-shadow 0.15s ease;
 
     &:hover { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16); }
+
+    &.experience__project--text { padding-left: 0.8em; min-height: 3.7em; }
 
     img {
       width: 4.5em;

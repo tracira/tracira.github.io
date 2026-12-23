@@ -1,5 +1,5 @@
 # Experience page entries, newest start date first.
-# `projects` lists the permalinks of pages in _portfolio/ to link to.
+# `projects` lists permalinks of pages in _portfolio/; `links` adds other buttons.
 
 - title: "Software Engineer Intern, Backend Dev"
   org: "Hefei Xinda Rui Technology"
@@ -13,45 +13,81 @@
     - "Extended the JUnit and Mockito tests to the new publisher module, reaching 90% coverage"
   tech: [Java, Spring Cloud, MyBatis-Plus, MySQL, RabbitMQ, WebSocket, Baidu AI OCR]
 
-- title: "Software Engineer Intern, Game Dev"
-  org: "Veer VR"
+- title: "VR Game Development Intern"
+  org: "Veer VR (Shenzhen Saibu Innovation Technology)"
   location: "Shenzhen, China"
   dates: "Jun. 2025 – Aug. 2025"
   bullets:
-    - "Built VR golf mechanics in Unity/C#: club adjustment, ball physics and procedural hole generation"
-    - "Fixed a production issue where high-speed shots got past collision detection"
-    - "Built a snap system that saves layouts as JSON and streams them on demand with Addressables"
-    - "Profiled frame bottlenecks and reduced frame congestion at peak load in the MR modes"
+    - "Helped develop a golf game that switches between VR and MR, building core interaction systems on the company's Marble framework and custom front-end scripts on its UI framework"
+    - "Implemented golf mechanics: real-time club adjustment for different tracks and heights, high-speed collision detection with CCD Rigidbodies, ball physics with attenuation curves, object pooling, and automated hole creation with a Boolean plugin"
+    - "Built a modular Snap system driven by a state machine (Init, Preview, Snap, Complete) for ground and track-to-track snapping, with prefab generation automated from ScriptableObject configuration tables"
+    - "Added prop modules (acceleration pads, bounce pads, portals, black holes) and local saving and loading of user-created levels"
+    - "Fixed a production issue where high-speed shots got past collision detection, and reduced frame congestion at peak load in the MR modes"
+    - "Built a virtual window demo with AR Plane Manager and stencil masks: players place, resize and switch 3D scenes on real surfaces with controller raycasts"
   tech: [Unity, C#, OpenXR, Addressables, CCD]
   projects:
     - /portfolio/vr-golf/
     - /portfolio/spatial-window/
 
-- title: "Research Assistant"
-  org: "School of Computer Science, University of Nottingham"
+- title: "Undergraduate Research Assistant"
+  org: "HCI Lab, School of Computer Science, University of Nottingham Ningbo China"
   location: "Ningbo, China"
   dates: "Oct. 2024 – Oct. 2025"
-
-- title: "Research Consultant"
-  org: "WorldQuant"
-  type: "Part-time"
-  location: "Remote"
-  dates: "Oct. 2024 – May 2025"
-
-- title: "Research Assistant"
-  org: "University of Nottingham Ningbo China"
-  location: "Ningbo, China"
-  dates: "Sep. 2024 – May 2025"
+  note: "Understanding asymmetric collaboration in AR and VR environments, supervised by Dr. Boon Giin Lee and Dr. Matthew Pike"
   bullets:
-    - "Built an automated data collection pipeline with Python and Selenium, gathering information on over 500 economics faculty from Google Scholar and CNKI"
+    - "Migrated the multiplayer collaboration game CritterEscape from VR to AR with the Meta SDK"
+    - "Moved its networking from Photon PUN2 to Mirror and reworked communication and synchronization for lower latency and more stable real-time collaboration"
+    - "Customized Meta Spatial Anchor Core to support gesture-based anchor placement and keep players spatially aligned"
+    - "Ran a mixed-methods study with 52 participants aged 18–26 who had no immersive game experience, using behavioral data, the GEQ, SOCS and CLSS questionnaires, and interviews"
+    - "Found that VR increased immersion and flow but caused more cybersickness, suiting cognitively demanding collaboration, while AR allowed more natural social coordination but caused more spatial disorientation, suiting early-stage, social collaboration"
+    - "Co-first author of the resulting papers at ACM UIST 2025 (Adjunct) and IEEE VR 2026"
+  tech: [Unity, Meta SDK, Mirror, User study]
+  projects:
+    - /portfolio/critterescape/
+  links:
+    - label: "UIST 2025 paper"
+      url: /publication/asymmetric-collaboration/
+    - label: "IEEE VR 2026 paper"
+      url: /publication/vr-ar-social-presence/
+
+- title: "Team Leader and Technical Lead"
+  org: "Software Engineering Group Project, University of Nottingham Ningbo China"
+  location: "Ningbo, China"
+  dates: "Oct. 2024 – May 2025"
+  bullets:
+    - "Led a team of five building The Time Chronicles: Paradox Quests, an MR educational treasure hunt with five interconnected puzzle mini-games"
+    - "Built an LLM-powered virtual agent for voice interaction and in-game guidance, with Unity calling a Flask backend over REST and using speech-to-text, text-to-speech, Ollama and Unity Navigation"
+    - "Developed the MR gameplay with the Meta SDK, including melody and laser-reflection puzzles and portal transfer stations, with passthrough, occlusion, haptics and anchors"
+  tech: [Unity, Meta SDK, Flask, Ollama]
+  projects:
+    - /portfolio/time-chronicles/
+
+- title: "Undergraduate Research Assistant"
+  org: "Data Science Laboratory, School of Economics, University of Nottingham Ningbo China"
+  location: "Ningbo, China"
+  dates: "Sep. 2024 – Sep. 2025"
+  note: "Vertically funded research and publication-based output of academic economists, supervised by Dr. Stuart McDonald et al."
+  bullets:
+    - "Built an automated Python and Selenium pipeline collecting data on more than 500 economics professors from Google Scholar and CNKI"
+    - "Cleaned and structured the results into an academic-profile dataset for analyzing networks of economics scholars"
   tech: [Python, Selenium]
 
-- title: "2D Game Developer"
+- title: "Part-time Research Consultant"
+  org: "WorldQuant BRAIN"
+  location: "Remote"
+  dates: "Sep. 2024 – May 2025"
+  bullets:
+    - "Built an automated Python system (requests, pandas, itertools, pickle) for API session management, batch submissions and feature engineering on multi-dimensional financial data"
+    - "Delivered more than 100 alphas that were accepted for internal evaluation, and was awarded consulting fees"
+  tech: [Python, requests, pandas]
+
+- title: "Summer Workshop: Introduction to 2D Game Development"
   org: "National University of Singapore"
   location: "Singapore"
-  dates: "Jul. 2024"
+  dates: "Jun. 2024 – Jul. 2024"
   bullets:
-    - "Built the cooperative puzzle game Black and White with a team of four in 14 days, at the School of Computing summer workshop on 2D game development supervised by Prof. Kelvin Sung"
+    - "Built Black and White, a two-player game with puzzle and survival modes, in a team of four, supervised by Prof. Kelvin Sung"
+    - "Implemented the core dual-player mechanics (movement, combat, collision detection) and helped develop the fluid effects"
   tech: [Unity 2D, WebGL]
   projects:
     - /portfolio/black-and-white/

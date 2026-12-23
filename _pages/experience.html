@@ -15,11 +15,15 @@ author_profile: true
 <span class="experience__dates">{{ job.dates }}</span>
 </header>
 <p class="experience__org"><strong>{{ job.org }}</strong>{% if job.type %} · {{ job.type }}{% endif %} · {{ job.location }}</p>
+{% if job.note %}<p class="experience__note">{{ job.note }}</p>{% endif %}
 {% if job.bullets %}<ul class="experience__bullets">{% for bullet in job.bullets %}<li>{{ bullet }}</li>{% endfor %}</ul>{% endif %}
 {% if job.tech %}<ul class="experience__tags">{% for tag in job.tech %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}
-{% if job.projects %}<div class="experience__projects">
+{% if job.projects or job.links %}<div class="experience__projects">
 {% for link in job.projects %}{% assign project = site.portfolio | where: "permalink", link | first %}
-<a class="experience__project" href="{{ project.url | prepend: base_path }}">{% if project.image %}<img src="{{ project.image | prepend: base_path }}" alt="" loading="lazy">{% endif %}<span>{{ project.title | split: " (" | first }} →</span></a>
+<a class="experience__project" href="{{ project.url | prepend: base_path }}">{% if project.image %}<img src="{{ project.image | prepend: base_path }}" alt="" loading="lazy">{% endif %}<span>{{ project.title | split: " (" | first | split: ":" | first }} →</span></a>
+{% endfor %}
+{% for link in job.links %}
+<a class="experience__project experience__project--text" href="{{ link.url | prepend: base_path }}"><span>{{ link.label }} →</span></a>
 {% endfor %}
 </div>{% endif %}
 </article>

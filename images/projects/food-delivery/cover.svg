@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Food delivery system: web front end, Spring Boot service, Redis cache, and a MySQL primary with a replica">
+  <rect width="800" height="500" fill="#3b2a20"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fdba74"/></marker></defs>
+  <g stroke="#fdba74" stroke-width="5" fill="none" marker-end="url(#a)">
+    <path d="M205 250 L285 250"/><path d="M500 215 L575 130"/><path d="M500 285 L575 350"/><path d="M675 390 L675 420"/>
+  </g>
+  <g font-family="Helvetica,Arial,sans-serif" font-size="30" text-anchor="middle" fill="#fff">
+    <rect x="40" y="190" width="165" height="120" rx="14" fill="#57473c"/><text x="122" y="260">Web app</text>
+    <rect x="300" y="170" width="200" height="160" rx="14" fill="#c2410c"/><text x="400" y="240">Spring</text><text x="400" y="278">Boot</text>
+    <rect x="590" y="70" width="170" height="110" rx="14" fill="#57473c"/><text x="675" y="136">Redis</text>
+    <rect x="590" y="290" width="170" height="95" rx="14" fill="#57473c"/><text x="675" y="348">MySQL</text>
+    <rect x="590" y="425" width="170" height="55" rx="12" fill="#57473c"/><text x="675" y="462" font-size="26">Replica</text>
+  </g>
+</svg>
