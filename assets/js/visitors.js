@@ -19,7 +19,7 @@
   function fill(list, rows) {
     list.textContent = '';
     rows.sort(function (a, b) { return b.visitors - a.visitors; });
-    rows.slice(0, 8).forEach(function (row) {
+    rows.slice(0, 5).forEach(function (row) {
       var item = document.createElement('li');
       var name = document.createElement('span');
       var number = document.createElement('span');
@@ -53,7 +53,7 @@
       var title = document.createElementNS('http://www.w3.org/2000/svg', 'title');
       dot.setAttribute('cx', (place.lon + 180) * 1000 / 360);
       dot.setAttribute('cy', (90 - place.lat) * 1000 / 360);
-      dot.setAttribute('r', Math.min(5 + Math.sqrt(place.visitors) * 1.8, 20));
+      dot.setAttribute('r', Math.min(8 + Math.sqrt(place.visitors) * 2.5, 24));
       title.textContent = label + ': ' + count(place.visitors, 'visitor') + ', ' + count(place.views, 'page view');
       dot.append(title);
       dots.append(dot);
