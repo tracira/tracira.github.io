@@ -4,3 +4,18 @@
 <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
 
 <!-- end custom footer snippets -->
+
+<!-- Count the visit by country and city (stats-worker/). Opening any page once with ?nocount skips this browser. -->
+{% if site.visitor_api %}<script>
+(function () {
+  if (location.hostname !== 'tracira.github.io') return;
+  var first = true;
+  try {
+    if (/[?&]nocount\b/.test(location.search)) localStorage.setItem('nocount', '1');
+    if (localStorage.getItem('nocount')) return;
+    first = !localStorage.getItem('counted');
+    localStorage.setItem('counted', '1');
+  } catch (e) {}
+  fetch('{{ site.visitor_api }}/hit?new=' + (first ? 1 : 0), { method: 'POST', keepalive: true }).catch(function () {});
+})();
+</script>{% endif %}

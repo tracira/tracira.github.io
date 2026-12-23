@@ -1,0 +1,14 @@
+<section class="visitors" id="visitors" data-api="{{ site.visitor_api }}">
+<h2 id="visitors-heading">Visitors</h2>
+<p class="visitors__totals" data-visitors-status>Loading visitor numbers…</p>
+<svg class="visitors__map" viewBox="0 8 1000 404" role="img" aria-label="World map showing where visitors come from">
+<image href="{{ '/images/world-land.svg' | relative_url }}" x="0" y="0" width="1000" height="500"></image>
+<g data-visitors-dots></g>
+</svg>
+<div class="visitors__tables" hidden>
+<div><h3>Countries</h3><ol data-visitors-countries></ol></div>
+<div><h3>Cities</h3><ol data-visitors-cities></ol></div>
+</div>
+<p class="visitors__note">Counted by country and city since December 2026. IP addresses are not stored.</p>
+</section>
+<script src="{{ '/assets/js/visitors.js' | relative_url }}" defer></script>

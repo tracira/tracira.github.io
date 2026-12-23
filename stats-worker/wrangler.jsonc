@@ -1,0 +1,11 @@
+// Visitor counter for tracira.github.io. Deploy with: npx wrangler deploy
+{
+  "name": "tracira-visitors",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [
+    { "binding": "DB", "database_name": "tracira-visitors", "database_id": "5e1b8b80-c58b-4239-9ae2-91732242cf15" }
+  ]
+}

@@ -13,6 +13,7 @@ Source of <https://tracira.github.io>, built with the [Academic Pages](https://g
 | Projects (each needs a `category` listed under `portfolio_category` in `_config.yml`; `image`, `tech` and `links` fill in its card; pictures go in `images/projects/`) | `_portfolio/` |
 | Experience (`projects` links an entry to pages in `_portfolio/`) | `_data/experience.yml` |
 | Publications | `_publications/` |
+| Visitor counter and map (Cloudflare Worker; after editing it run `npx wrangler deploy` in `stats-worker/`) | `stats-worker/`, `_includes/visitor-map.html`, `assets/js/visitors.js` |
 
 To add a photo, put it in `images/` and set `author.avatar` in `_config.yml` to the file name.
 

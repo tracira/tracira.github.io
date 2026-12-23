@@ -60,6 +60,9 @@ og_image                 : # filename in /images/ for social media previews
 og_description           : "Personal website of Guoyueyang (Tracer) Cheng"
 
 # Analytics
+# Visitor counter behind the home page map (source in stats-worker/)
+visitor_api: "https://tracira-visitors.tracira.workers.dev"
+
 analytics:
   provider               : false
 
@@ -79,6 +82,7 @@ exclude:
   - LICENSE
   - README.md
   - node_modules
+  - stats-worker
   - vendor
 keep_files:
   - .git
