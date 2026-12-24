@@ -9,7 +9,7 @@ Source of <https://tracira.github.io>, built with the [Academic Pages](https://g
 | Name, sidebar, contact links | `_config.yml` |
 | Header menu | `_data/navigation.yml` |
 | Home page | `_pages/about.md` |
-| Resume (the header link downloads it) | `files/Guoyueyang_Cheng_Resume.pdf` |
+| Resume (previewed on `/resume/`; the deploy workflow makes the phone preview image from the PDF) | `files/Guoyueyang_Cheng_Resume.pdf` |
 | Projects (each needs a `category` listed under `portfolio_category` in `_config.yml`; `image`, `tech` and `links` fill in its card; pictures go in `images/projects/`) | `_portfolio/` |
 | Experience (`projects` links an entry to pages in `_portfolio/`) | `_data/experience.yml` |
 | Publications | `_publications/` |

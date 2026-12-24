@@ -1,0 +1,36 @@
+---
+layout: archive
+title: "Resume"
+permalink: /resume/
+redirect_from:
+  - /cv/
+---
+
+{% include base_path %}
+{% assign pdf = base_path | append: "/files/Guoyueyang_Cheng_Resume.pdf" %}
+
+<div class="resume">
+<div class="resume__header">
+<p class="resume__name">{{ site.author.name }}</p>
+<p class="resume__actions">
+<a class="btn btn--primary" href="{{ pdf }}" download>Download PDF</a>
+<a class="btn resume__open" href="{{ pdf }}" target="_blank" rel="noopener">Open in new tab ↗</a>
+</p>
+</div>
+<div class="resume__preview" id="resume-preview" data-pdf="{{ pdf }}">
+<a href="{{ pdf }}"><img src="{{ base_path }}/files/resume-preview.png" alt="Resume of {{ site.author.name }}"></a>
+</div>
+</div>
+
+<script>
+(function () {
+  var box = document.getElementById("resume-preview");
+  if (!navigator.pdfViewerEnabled || window.matchMedia("(pointer: coarse)").matches) return;
+  var frame = document.createElement("iframe");
+  frame.src = box.getAttribute("data-pdf") + "#view=FitH&navpanes=0";
+  frame.title = "Resume PDF";
+  box.textContent = "";
+  box.appendChild(frame);
+  box.classList.add("resume__preview--viewer");
+})();
+</script>

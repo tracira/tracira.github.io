@@ -11,5 +11,4 @@ main:
     url: /publications/
 
   - title: "Resume"
-    url: /files/Guoyueyang_Cheng_Resume.pdf
-    download: true
+    url: /resume/

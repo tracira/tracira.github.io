@@ -43,6 +43,11 @@ jobs:
       - name: Minify JS files
         run: |
           uglifyjs assets/js/plugins/jquery.greedy-navigation.js assets/js/_main.js assets/js/theme.js -c -m -o assets/js/main.min.js
+      - name: Render the resume preview image
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          pdftoppm -png -r 200 -singlefile files/Guoyueyang_Cheng_Resume.pdf files/resume-preview
       - name: Configure GitHub Pages
         id: pages
         uses: actions/configure-pages@v6.0.0

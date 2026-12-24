@@ -27,3 +27,4 @@ assets/js/main.min.js
 
 # Local state of the Cloudflare Wrangler CLI
 .wrangler/
+files/resume-preview.png
