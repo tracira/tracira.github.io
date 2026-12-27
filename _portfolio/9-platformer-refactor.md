@@ -3,7 +3,9 @@ title: "2D Platformer Refactor and Game Engine"
 collection: portfolio
 category: xr-games
 permalink: /portfolio/platformer-refactor/
-image: https://i.ytimg.com/vi/o317RR905DI/mqdefault.jpg
+# a gameplay frame from the video; 16 / 9 crops its black bars
+image: https://i.ytimg.com/vi/o317RR905DI/sd3.jpg
+image_ratio: "16 / 9"
 excerpt: "A JFrame platformer refactored into a maintainable Java and JavaFX game with a custom engine. Team lead."
 tech: [Java, JavaFX, JUnit]
 links:
