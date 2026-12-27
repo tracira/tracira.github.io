@@ -6,23 +6,22 @@
   location: "Hefei, China"
   dates: "Jun. 2026 – Aug. 2026"
   bullets:
-    - "Built ride-sharing publisher modules with Spring Cloud, MyBatis-Plus and MySQL, deployed on Alibaba Cloud, with an MVP initially designed to serve 20,000 active users"
-    - "Automated vehicle-document and route entry during driver onboarding with Baidu AI OCR and map APIs, reducing entry time to 10 s per vehicle"
-    - "Implemented ride requests over RabbitMQ with time-based expiration and rollback, automatically cancelling about 50 stale ride invitations per day"
-    - "Built a WebSocket messaging service for coordinating trips, delivering messages in under 100 ms at 100 concurrent users"
-    - "Extended the JUnit and Mockito tests to the new publisher module, reaching 90% coverage"
+    - "Built ride sharing publisher modules with Spring Cloud, MyBatis-Plus, MySQL, enabling different user groups to find ride sharing matches deployed through AlibabaCloud with MVP initially designed for serving 20,000 active users"
+    - "Automated vehicle-document and route entry during driver onboarding with Baidu AI OCR and map APIs, extracting document fields and route details automatically and reducing per-vehicle entry time to 10s"
+    - "Implemented ride-request mechanism through RabbitMQ-based messaging featuring time-based expiration and rollback mechanism, automatically cancelling about 50 stale ride invitations per day without manual cleanup"
+    - "Built WebSocket-based client-messaging service which enables different user groups to coordinate trip details in real time, delivering in-app messages in under 100 ms at 100 concurrent users over persistent bidirectional connections"
+    - "Extended JUnit-based unit testing framework featuring Mockito to the new publisher module, attaining 90% coverage by mocking downstream services and database calls in isolated and repeatable unit tests for each publisher workflow"
   tech: [Java, Spring Cloud, MyBatis-Plus, MySQL, RabbitMQ, WebSocket, Baidu AI OCR]
 
-- title: "VR Game Development Intern"
+- title: "Software Engineer Intern, Game Dev"
   org: "Veer VR (Shenzhen Saibu Innovation Technology)"
   location: "Shenzhen, China"
   dates: "Jun. 2025 – Aug. 2025"
   bullets:
-    - "Helped develop a golf game that switches between VR and MR, building core interaction systems on the company's Marble framework and custom front-end scripts on its UI framework"
-    - "Implemented golf mechanics: real-time club adjustment for different tracks and heights, high-speed collision detection with CCD Rigidbodies, ball physics with attenuation curves, object pooling, and automated hole creation with a Boolean plugin"
-    - "Built a modular Snap system driven by a state machine (Init, Preview, Snap, Complete) for ground and track-to-track snapping, with prefab generation automated from ScriptableObject configuration tables"
-    - "Added prop modules (acceleration pads, bounce pads, portals, black holes) and local saving and loading of user-created levels"
-    - "Fixed a production issue where high-speed shots got past collision detection, and reduced frame congestion at peak load in the MR modes"
+    - "Engineered VR golf mechanics in Unity/C# with OpenXR, covering club adjustment, ball physics, and procedural hole generation, so that every round is played on a freshly generated course layout with varied terrain and hole placement"
+    - "Diagnosed a production issue reported through user support tickets where high-speed VR golf shots bypassed collision detection, fixing it via Rigidbody MovePosition with CCD to ensure stable physics at any shot speed"
+    - "Built a Snap system with state machine workflow mechanism, serializing layouts to JSON and streaming via Addressables, so that saved layouts load on demand instead of all being bundled and loaded at startup"
+    - "Collaborated cross-functionally in Agile/Scrum sprints with designers and testers, iterating on gameplay from playtesting feedback and design reviews to refine game feel, difficulty, and controls before each sprint build"
     - "Built a virtual window demo with AR Plane Manager and stencil masks: players place, resize and switch 3D scenes on real surfaces with controller raycasts"
   tech: [Unity, C#, OpenXR, Addressables, CCD]
   projects:
