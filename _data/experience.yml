@@ -11,7 +11,7 @@
     - "Implemented ride-request mechanism through RabbitMQ-based messaging featuring time-based expiration and rollback mechanism, automatically cancelling about 50 stale ride invitations per day without manual cleanup"
     - "Built WebSocket-based client-messaging service which enables different user groups to coordinate trip details in real time, delivering in-app messages in under 100 ms at 100 concurrent users over persistent bidirectional connections"
     - "Extended JUnit-based unit testing framework featuring Mockito to the new publisher module, attaining 90% coverage by mocking downstream services and database calls in isolated and repeatable unit tests for each publisher workflow"
-  tech: [Java, Spring Cloud, MyBatis-Plus, MySQL, RabbitMQ, WebSocket, Baidu AI OCR]
+  tech: [Java, Spring Cloud, MyBatis-Plus, MySQL, RabbitMQ, WebSocket]
 
 - title: "Software Engineer Intern, Game Dev"
   org: "Veer VR (Shenzhen Saibu Innovation Technology)"
