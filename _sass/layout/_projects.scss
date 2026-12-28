@@ -115,3 +115,35 @@ figure.project-figure {
 
   figcaption { margin: 0; }
 }
+
+/* Selected work on the home page: a small picture, a title and one line */
+.selected-work {
+  margin: 0.5em 0 1.5em;
+
+  a.selected-work__item {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    padding: 0.7em 0;
+    border-top: 1px solid var(--global-border-color);
+    color: var(--global-text-color);
+    text-decoration: none;
+
+    &:hover strong { text-decoration: underline; }
+  }
+
+  img {
+    flex: none;
+    width: 6em;
+    height: 3.75em;
+    margin: 0;
+    object-fit: cover;
+    border: 1px solid var(--global-border-color);
+    border-radius: 4px;
+  }
+
+  .selected-work__text {
+    strong { display: block; color: var(--global-link-color); font-size: 0.85em; }
+    span { display: block; font-size: 0.75em; line-height: 1.45; }
+  }
+}

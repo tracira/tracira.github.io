@@ -1,0 +1,10 @@
+{% include base_path %}
+<div class="selected-work">
+{% for item in site.data.selected_work %}
+{% assign project = site.portfolio | where: "permalink", item.page | first %}
+<a class="selected-work__item" href="{{ project.url | prepend: base_path }}">
+<img src="{{ project.image | prepend: base_path }}" alt="">
+<span class="selected-work__text"><strong>{{ item.title }}</strong><span>{{ item.summary }}</span></span>
+</a>
+{% endfor %}
+</div>

@@ -1,0 +1,18 @@
+# Projects shown on the home page, in this order.
+# `page` is the permalink of a page in _portfolio/; its `image` is the thumbnail.
+
+- page: /portfolio/talentagent/
+  title: "TalentAgent"
+  summary: "Semantic job matching with pgvector search, Redis caching, Kafka consumers and a Claude agent"
+
+- page: /portfolio/raft-kv-store/
+  title: "Distributed Key-Value Store"
+  summary: "A replicated key-value store in C++20 built on Raft, with a crash-test harness"
+
+- page: /portfolio/critterescape/
+  title: "CritterEscape"
+  summary: "A two-player AR escape room for STEM learning, studied in two co-first-author papers"
+
+- page: /portfolio/time-chronicles/
+  title: "The Time Chronicles"
+  summary: "A mixed reality treasure hunt with a virtual agent you can talk to, built by a team of five that I led"
