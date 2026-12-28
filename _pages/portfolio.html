@@ -8,8 +8,9 @@ author_profile: true
 {% include base_path %}
 
 {% for category in site.portfolio_category %}
-<h2>{{ category[1].title }}</h2>
 {% assign projects = site.portfolio | where: "category", category[0] %}
+{% if projects.size == 0 %}{% continue %}{% endif %}
+<h2>{{ category[1].title }}</h2>
 <div class="project-grid">
 {% for post in projects %}{% unless post.more %}
 {% include project-card.html %}

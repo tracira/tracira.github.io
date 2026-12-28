@@ -2,6 +2,7 @@
 title: "Campus Food Delivery System"
 collection: portfolio
 category: systems
+more: true
 permalink: /portfolio/campus-food-delivery/
 image: /images/projects/food-delivery/cover.svg
 excerpt: "A campus food delivery system with a separate front end and back end, built solo."

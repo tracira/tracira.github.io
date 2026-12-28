@@ -1,7 +1,8 @@
 ---
 title: "Spatial Virtual Window (Internship Demo at Veer VR)"
 collection: portfolio
-category: internship
+category: xr-games
+more: true
 permalink: /portfolio/spatial-window/
 image: /images/projects/spatial-window/cover.svg
 excerpt: "A mixed reality demo: draw a window on a real wall or floor and look into another 3D world through it."
