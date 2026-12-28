@@ -3,7 +3,7 @@ title: "Distributed Key-Value Store"
 collection: portfolio
 category: systems
 permalink: /portfolio/raft-kv-store/
-image: /images/projects/raft-kv-store/cover.svg
+image: /images/projects/raft-kv-store/cover.jpg
 excerpt: "A replicated key-value store in C++20 built on Raft, with a benchmark and crash-test harness."
 tech: [C++20, Raft, Protobuf, Docker]
 links:
@@ -13,13 +13,19 @@ links:
 
 *C++20, Linux, Raft, RPC, Protocol Buffers, Docker* · [Code on GitHub](https://github.com/tracira/raft-kv-store)
 
-{% include project-figure.html src="raft-kv-store/cover.svg" alt="Raft cluster: a leader replicating its log to two followers" caption="A 3-node cluster: the leader takes client requests and replicates its log to the followers." %}
+{% include project-figure.html src="raft-kv-store/console.jpg" alt="The web console with one server frozen and the other two still holding the data" caption="The web console with one server frozen: the other two keep the data. Sample data." %}
+
+<div style="display: flex; flex-wrap: wrap; gap: 1em; align-items: flex-start;">
+<div style="flex: 1 1 16em;">{% include project-figure.html src="raft-kv-store/history.jpg" alt="The same requests recorded on all three servers" caption="Every server keeps the same history" %}</div>
+<div style="flex: 1 1 16em;">{% include project-figure.html src="raft-kv-store/skiplist.jpg" alt="The skip list with the search path to one key" caption="The skip list and the path to a key" %}</div>
+</div>
 
 ## What it does
 
 * Implemented Raft in C++20 with leader election, log replication and quorum commit, routing reads and writes through the log to a skip list state machine over a custom RPC layer built on Protobuf, muduo and TCP
 * Replicated log entries immediately in per-follower batches instead of waiting for heartbeats and made request handling asynchronous, boosting throughput 15x to 2,500 ops/s and cutting p99 latency from 154 ms to 8 ms at 16 concurrent clients
 * Built a Docker test harness that uses kill -9 to crash the leader of a 3-node cluster, measuring a median failover time of 375 ms over 20 trials and finding no stale reads in 5 runs under load
+* Built a web console for a live 3-node cluster to freeze or shut down any server, follow each server's log and search the skip list
 
 ## Benchmark
 

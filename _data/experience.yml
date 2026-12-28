@@ -15,7 +15,7 @@
   tech: [Java, Spring Cloud, MyBatis-Plus, MySQL, RabbitMQ, WebSocket]
   cover: /images/experience/ride-sharing.svg
   cover_label: "Ride-sharing backend"
-  cover_alt: "Diagram of the publisher modules on AlibabaCloud with drivers, riders and MySQL, beside OCR onboarding, request expiry through RabbitMQ and WebSocket messaging"
+  cover_alt: "Illustration of drivers and riders being matched, with document scanning, request expiry and in-app chat"
 
 - title: "Software Engineer Intern, Game Dev"
   org: "Veer VR (Shenzhen Saibu Innovation Technology)"

@@ -13,7 +13,7 @@ links:
 
 *Unity, C#, OpenXR, Addressables, CCD* · Jun. – Aug. 2025 · Veer VR, Shenzhen
 
-{% include project-figure.html src="vr-golf/cover.svg" alt="Illustration of a mini golf course built from straight, curved and ramp pieces that snap together, beside diagrams of the collision fix, procedural holes and layout saving" caption="Illustration, not a screenshot" %}
+{% include project-figure.html src="vr-golf/cover.svg" alt="Illustration of a mini golf course on two levels, a track piece being snapped into place and a headset" caption="Illustration, not a screenshot" %}
 
 A mini golf game switchable between VR and MR, with mechanics similar to Walkabout Mini Golf VR, developed during my game development internship.
 
