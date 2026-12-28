@@ -15,8 +15,4 @@ I have interned as a backend developer at Hefei Xinda Rui Technology (summer 202
 
 You can find more in my [resume](/resume/), [experience](/experience/), [projects](/portfolio/), and [publications](/publications/).
 
-## Selected Work
-
-{% include selected-work.html %}
-
 {% include visitor-map.html %}
