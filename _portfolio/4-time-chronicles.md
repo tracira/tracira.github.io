@@ -3,7 +3,7 @@ title: "The Time Chronicles: Paradox Quests"
 collection: portfolio
 category: xr-games
 permalink: /portfolio/time-chronicles/
-image: /images/projects/time-chronicles/cover.svg
+image: /images/projects/time-chronicles/cover.jpg
 excerpt: "A mixed reality educational treasure hunt with an LLM-based virtual agent you can talk to. Team lead of five."
 tech: [Unity, Meta SDK, LLM agent, Flask]
 links:
@@ -16,8 +16,6 @@ links:
 A mixed reality treasure hunt designed to train cognitive skills through a story. You play Dr. Zhou, whose lab accident has scattered the Energy Cells that keep time stable. With Xiaoge, a time guardian, you solve puzzles across historical eras to get them back. The game is set on the first floor of the Innovation and Enterprise Building at the University of Nottingham Ningbo China.
 
 It was a software engineering group project supervised by Dr. Boon Giin Lee. I led the team of five through bidding, design, implementation and presentation, and contributed over 65% of the code, mainly the MR interactions, the mini-games and the virtual agent.
-
-{% include project-figure.html src="time-chronicles/cover.svg" alt="Illustration of a mixed reality headset with the six puzzles floating around it" caption="Illustration of the headset and the six puzzles, not screenshots" %}
 
 {% include video-embed.html id="sBAbaUGdr6E" title="The Time Chronicles video" %}
 

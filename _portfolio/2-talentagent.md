@@ -3,7 +3,7 @@ title: "TalentAgent: Semantic Job Matching Engine"
 collection: portfolio
 category: systems
 permalink: /portfolio/talentagent/
-image: /images/projects/talentagent/cover.svg
+image: /images/projects/talentagent/cover.png
 excerpt: "A semantic job matching engine: pgvector retrieval and skill-overlap re-ranking in a FastAPI service, with Redis caching, Kafka consumers and a Claude agent."
 tech: [Python, FastAPI, LangGraph, Claude API, PostgreSQL, pgvector, Redis, Kafka]
 links:
@@ -13,7 +13,7 @@ links:
 
 *Python, FastAPI, LangGraph, Claude, PostgreSQL, Redis, Kafka* · [Code on GitHub](https://github.com/tracira/TalentAgent)
 
-{% include project-figure.html src="talentagent/cover.svg" alt="Job postings turned into embeddings and stored in pgvector" caption="Job postings are cleaned, embedded and stored in pgvector for similarity search." %}
+{% include project-figure.html src="talentagent/cover.png" alt="The job-search assistant listing matched jobs with the skills the profile has and the ones it lacks" caption="The local job-search assistant showing matches for an example profile" %}
 
 ## What I built
 
