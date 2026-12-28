@@ -3,7 +3,7 @@ title: "CritterEscape: A Multiplayer STEM Educational Game in AR"
 collection: portfolio
 category: xr-games
 permalink: /portfolio/critterescape/
-image: /images/projects/critterescape/cover.svg
+image: /images/projects/critterescape/cover.jpg
 excerpt: "A two-player escape-room game for STEM learning, rebuilt from VR into AR and studied in two co-first-author papers."
 tech: [Unity, Meta SDK, Mirror, AR]
 links:
@@ -36,8 +36,6 @@ The mini-games double as the experimental tasks for comparing the VR and AR vers
 {% include project-figure.html src="critterescape/minigame-potion.jpg" caption="Potion brewing: (a) shared scene, (b, c) VR views, (d, e) AR views" %}
 {% include project-figure.html src="critterescape/minigame-shapes.jpg" caption="Shape alignment: (a) shared scene, (b, c) VR views, (d, e) AR views" %}
 </div>
-
-{% include project-figure.html src="critterescape/cover.svg" alt="Illustration of two players in headsets sharing one room through spatial anchors and Mirror networking" caption="Illustration of how the two headsets stay in step, not a screenshot" %}
 
 ## Multiplayer networking
 
