@@ -9,10 +9,21 @@ author_profile: true
 
 {% for category in site.portfolio_category %}
 <h2>{{ category[1].title }}</h2>
-<div class="project-grid">
 {% assign projects = site.portfolio | where: "category", category[0] %}
-{% for post in projects %}
+<div class="project-grid">
+{% for post in projects %}{% unless post.more %}
+{% include project-card.html %}
+{% endunless %}{% endfor %}
+</div>
+{% assign extra = projects | where: "more", true %}
+{% if extra.size > 0 %}
+<details class="project-more">
+<summary>Click to view more</summary>
+<div class="project-grid">
+{% for post in extra %}
 {% include project-card.html %}
 {% endfor %}
 </div>
+</details>
+{% endif %}
 {% endfor %}

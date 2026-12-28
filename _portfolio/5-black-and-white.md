@@ -2,6 +2,7 @@
 title: "Black & White: A Two-Player Co-op Puzzle Game"
 collection: portfolio
 category: xr-games
+more: true
 permalink: /portfolio/black-and-white/
 image: /images/projects/black-and-white/cover.jpg
 excerpt: "A 2D two-player puzzle and survival game built in 14 days: fluid of your own color is safe, the other color hurts."
