@@ -12,7 +12,10 @@ author_profile: true
 {% if projects.size == 0 %}{% continue %}{% endif %}
 <h2>{{ category[1].title }}</h2>
 <div class="project-grid">
-{% for post in projects %}{% unless post.more %}
+{% for post in projects %}{% if post.pinned %}
+{% include project-card.html %}
+{% endif %}{% endfor %}
+{% for post in projects %}{% unless post.more or post.pinned %}
 {% include project-card.html %}
 {% endunless %}{% endfor %}
 </div>
