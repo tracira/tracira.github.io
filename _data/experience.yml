@@ -1,5 +1,7 @@
 # Experience page entries, newest start date first.
 # `projects` lists permalinks of pages in _portfolio/; `links` adds other buttons.
+# `showcase: true` shows the project covers large, marked as illustrations.
+# `cover` adds one large picture to an entry that has no project page.
 
 - title: "Software Engineer Intern, Backend Dev"
   org: "Hefei Xinda Rui Technology"
@@ -12,6 +14,10 @@
     - "Built WebSocket-based client-messaging service which enables different user groups to coordinate trip details in real time, delivering in-app messages in under 100 ms at 100 concurrent users over persistent bidirectional connections"
     - "Extended JUnit-based unit testing framework featuring Mockito to the new publisher module, attaining 90% coverage by mocking downstream services and database calls in isolated and repeatable unit tests for each publisher workflow"
   tech: [Java, Spring Cloud, MyBatis-Plus, MySQL, RabbitMQ, WebSocket]
+  showcase: true
+  cover: /images/experience/ride-sharing.svg
+  cover_label: "Ride-sharing backend"
+  cover_alt: "Diagram of the publisher modules on AlibabaCloud with drivers, riders and MySQL, beside OCR onboarding, request expiry through RabbitMQ and WebSocket messaging"
 
 - title: "Software Engineer Intern, Game Dev"
   org: "Veer VR (Shenzhen Saibu Innovation Technology)"
@@ -24,6 +30,7 @@
     - "Collaborated cross-functionally in Agile/Scrum sprints with designers and testers, iterating on gameplay from playtesting feedback and design reviews to refine game feel, difficulty, and controls before each sprint build"
     - "Built a virtual window demo with AR Plane Manager and stencil masks: players place, resize and switch 3D scenes on real surfaces with controller raycasts"
   tech: [Unity, C#, OpenXR, Addressables, CCD]
+  showcase: true
   projects:
     - /portfolio/vr-golf/
     - /portfolio/spatial-window/

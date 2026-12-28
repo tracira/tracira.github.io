@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration of a mixed reality headset and controllers with six floating screens: the library time machine, a dinosaur skeleton, a piano score, a laser puzzle, a combination lock and paintings">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff"/></linearGradient><linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f8f9"/><stop offset="1" stop-color="#f7f8f9"/></linearGradient><filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter><style>.float{animation:f 6s ease-in-out infinite}.f1,.f4{animation-delay:-2s}.f2,.f5{animation-delay:-4s}@keyframes f{50%{transform:translateY(-7px)}}.beam{animation:b 4s ease-in-out infinite}@keyframes b{50%{opacity:.4}}.orbit{animation:o 9s linear infinite}@keyframes o{to{stroke-dashoffset:-120}}@media (prefers-reduced-motion:reduce){.float,.beam,.orbit{animation:none}}</style><linearGradient id="shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#66707a"/><stop offset="1" stop-color="#1f2327"/></linearGradient><linearGradient id="visor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#505a64"/><stop offset="1" stop-color="#181b1f"/></linearGradient><radialGradient id="lens" cx="0.6" cy="0.35" r="0.75"><stop offset="0" stop-color="#b9e4ee"/><stop offset="0.45" stop-color="#4c7d8e"/><stop offset="1" stop-color="#152a31"/></radialGradient><radialGradient id="halo"><stop offset="0" stop-color="#4c7d8e" stop-opacity="0.26"/><stop offset="1" stop-color="#4c7d8e" stop-opacity="0"/></radialGradient></defs>
+<rect x="0" y="0" width="800" height="500" rx="0" fill="url(#bg)" stroke="none" stroke-width="1" />
+<path d="M214 372H586" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M214 392H586" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M214 418H586" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M214 452H586" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M298 360L168 494" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M332 360L245 494" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M366 360L322 494" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M400 360L400 494" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M434 360L478 494" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M468 360L555 494" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M502 360L632 494" fill="none" stroke="#dfe3e6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="262.0,252.0 206.0,62.0 206.0,170.0 262.0,278.0" fill="#4c7d8e" stroke="none" stroke-width="1" stroke-linejoin="round" class="beam" opacity="0.09"/>
+<polygon points="262.0,252.0 206.0,202.0 206.0,310.0 262.0,278.0" fill="#4c7d8e" stroke="none" stroke-width="1" stroke-linejoin="round" class="beam" opacity="0.09"/>
+<polygon points="262.0,252.0 206.0,342.0 206.0,450.0 262.0,278.0" fill="#4c7d8e" stroke="none" stroke-width="1" stroke-linejoin="round" class="beam" opacity="0.09"/>
+<polygon points="538.0,252.0 594.0,62.0 594.0,170.0 538.0,278.0" fill="#4c7d8e" stroke="none" stroke-width="1" stroke-linejoin="round" class="beam" opacity="0.09"/>
+<polygon points="538.0,252.0 594.0,202.0 594.0,310.0 538.0,278.0" fill="#4c7d8e" stroke="none" stroke-width="1" stroke-linejoin="round" class="beam" opacity="0.09"/>
+<polygon points="538.0,252.0 594.0,342.0 594.0,450.0 538.0,278.0" fill="#4c7d8e" stroke="none" stroke-width="1" stroke-linejoin="round" class="beam" opacity="0.09"/>
+<ellipse cx="400" cy="262" rx="215" ry="150" fill="url(#halo)"/><path d="M212 268A188 80 0 0 1 588 268" fill="none" stroke="#4c7d8e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/><path d="M212 268A188 80 0 0 1 588 268" fill="none" stroke="#4c7d8e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" class="orbit" opacity="0.4" stroke-dasharray="2 10" style="stroke-linecap:butt"/><circle cx="223.0" cy="241.0" r="20" fill="#4c7d8e" stroke="none" stroke-width="1" opacity="0.18"/><rect x="218" y="221" width="10" height="5" rx="1.5" fill="#50575e" stroke="none" stroke-width="1" /><rect x="213" y="225" width="20" height="34" rx="7" fill="#4c7d8e" stroke="none" stroke-width="1" /><path d="M219 234h8M219 242h8M219 250h8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="577.0" cy="241.0" r="20" fill="#4c7d8e" stroke="none" stroke-width="1" opacity="0.18"/><rect x="572" y="221" width="10" height="5" rx="1.5" fill="#50575e" stroke="none" stroke-width="1" /><rect x="567" y="225" width="20" height="34" rx="7" fill="#4c7d8e" stroke="none" stroke-width="1" /><path d="M573 234h8M573 242h8M573 250h8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M262 244C234 200 306 170 400 168C494 170 566 200 538 244" fill="none" stroke="#3b4147" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" /><path d="M400 176V204" fill="none" stroke="#50575e" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="400" cy="342" rx="150" ry="10" fill="#2b2f33" opacity="0.10"/><rect x="252" y="198" width="296" height="134" rx="62" fill="url(#shell)" stroke="none" stroke-width="1" /><rect x="263" y="208" width="274" height="112" rx="52" fill="url(#visor)" stroke="none" stroke-width="1" /><path d="M290 224Q400 204 510 224" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.28"/><path d="M286 314Q314 322 344 320M456 320Q486 322 514 314" fill="none" stroke="#4c7d8e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/><rect x="306" y="232" width="30" height="70" rx="15" fill="#16181b" stroke="none" stroke-width="1" /><circle cx="321.0" cy="252.0" r="11" fill="url(#lens)" stroke="none" stroke-width="1" /><circle cx="325.0" cy="248.0" r="3" fill="#ffffff" stroke="none" stroke-width="1" /><circle cx="321.0" cy="283.0" r="5" fill="#50575e" stroke="none" stroke-width="1" /><rect x="385" y="232" width="30" height="70" rx="15" fill="#16181b" stroke="none" stroke-width="1" /><circle cx="400.0" cy="252.0" r="11" fill="url(#lens)" stroke="none" stroke-width="1" /><circle cx="404.0" cy="248.0" r="3" fill="#ffffff" stroke="none" stroke-width="1" /><circle cx="400.0" cy="283.0" r="5" fill="#50575e" stroke="none" stroke-width="1" /><rect x="464" y="232" width="30" height="70" rx="15" fill="#16181b" stroke="none" stroke-width="1" /><circle cx="479.0" cy="252.0" r="11" fill="url(#lens)" stroke="none" stroke-width="1" /><circle cx="483.0" cy="248.0" r="3" fill="#ffffff" stroke="none" stroke-width="1" /><circle cx="479.0" cy="283.0" r="5" fill="#50575e" stroke="none" stroke-width="1" /><path d="M368 333Q400 298 432 333" fill="#ffffff" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" /><path d="M326 374q-4 26 -20 52" fill="none" stroke="#3b4147" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="329" cy="368" rx="28" ry="20" fill="url(#shell)"/><circle cx="322.0" cy="363.0" r="9" fill="#16181b" stroke="#50575e" stroke-width="2" /><circle cx="341.0" cy="369.0" r="4" fill="#4c7d8e" stroke="none" stroke-width="1" /><circle cx="333.0" cy="378.0" r="4" fill="#ffffff" stroke="none" stroke-width="1" /><path d="M474 374q4 26 20 52" fill="none" stroke="#3b4147" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="471" cy="368" rx="28" ry="20" fill="url(#shell)"/><circle cx="478.0" cy="363.0" r="9" fill="#16181b" stroke="#50575e" stroke-width="2" /><circle cx="459.0" cy="369.0" r="4" fill="#4c7d8e" stroke="none" stroke-width="1" /><circle cx="467.0" cy="378.0" r="4" fill="#ffffff" stroke="none" stroke-width="1" /><path d="M212 268A188 80 0 0 0 588 268" fill="none" stroke="#4c7d8e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/><path d="M212 268A188 80 0 0 0 588 268" fill="none" stroke="#4c7d8e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" class="orbit" opacity="0.4" stroke-dasharray="2 10" style="stroke-linecap:butt"/><circle cx="400.0" cy="348.0" r="20" fill="#4c7d8e" stroke="none" stroke-width="1" opacity="0.18"/><rect x="395" y="328" width="10" height="5" rx="1.5" fill="#50575e" stroke="none" stroke-width="1" /><rect x="390" y="332" width="20" height="34" rx="7" fill="#4c7d8e" stroke="none" stroke-width="1" /><path d="M396 341h8M396 349h8M396 357h8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="400" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#33383c" text-anchor="middle">The Time Chronicles</text>
+<text x="400" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#7d848a" text-anchor="middle">Paradox Quests</text>
+<text x="400" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#4c7d8e" text-anchor="middle">Mixed reality on Meta Quest 3</text>
+<text x="400" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#33383c" text-anchor="middle">Team lead of five · 65%+ of the code</text>
+<text x="400" y="458" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#33383c" text-anchor="middle">Voice agent on Whisper + Ollama</text>
+<text x="400" y="480" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#7d848a" text-anchor="middle">Grab · Poke · Passthrough · Occlusion · Haptics</text>
+<g transform="translate(14 34) scale(0.76) skewY(5)"><g class="float f0">
+<rect x="10" y="18" width="228" height="160" rx="14" fill="#2b2f33" stroke="none" stroke-width="1" opacity="0.2" filter="url(#soft)"/>
+<rect x="0" y="0" width="248" height="174" rx="14" fill="url(#card)" stroke="#dfe3e6" stroke-width="1.5" />
+<path d="M-5 17V-5H17M231 -5H253V17M253 157V179H231M17 179H-5V157" fill="none" stroke="#4c7d8e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="16" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#33383c" text-anchor="start">Library</text>
+<text x="16" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#7d848a" text-anchor="start">Find the book, set the year</text>
+<rect x="20" y="46" width="92" height="100" rx="6" fill="#ffffff" stroke="#bfc6cc" stroke-width="1.5" />
+<rect x="27" y="52" width="9" height="22" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="40" y="56" width="9" height="18" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="53" y="50" width="9" height="24" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="66" y="54" width="9" height="20" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="79" y="51" width="9" height="23" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="92" y="57" width="9" height="17" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<path d="M24 75h84" fill="none" stroke="#9aa2a9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="27" y="84" width="9" height="22" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="40" y="88" width="9" height="18" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="53" y="82" width="9" height="24" rx="1.5" fill="#4c7d8e" stroke="none" stroke-width="1" />
+<rect x="66" y="86" width="9" height="20" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="79" y="83" width="9" height="23" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="92" y="89" width="9" height="17" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<path d="M24 107h84" fill="none" stroke="#9aa2a9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="27" y="116" width="9" height="22" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="40" y="120" width="9" height="18" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="53" y="114" width="9" height="24" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="66" y="118" width="9" height="20" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="79" y="115" width="9" height="23" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<rect x="92" y="121" width="9" height="17" rx="1.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<path d="M24 139h84" fill="none" stroke="#9aa2a9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="128" y="48" width="102" height="46" rx="8" fill="#ffffff" stroke="#4c7d8e" stroke-width="2" />
+<text x="179" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#4c7d8e" text-anchor="middle">1791</text>
+<path d="M132 110h94" fill="none" stroke="#9aa2a9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="150.0" cy="110.0" r="6" fill="#ffffff" stroke="#4c7d8e" stroke-width="2.5" />
+<path d="M132 124h94" fill="none" stroke="#9aa2a9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="196.0" cy="124.0" r="6" fill="#ffffff" stroke="#4c7d8e" stroke-width="2.5" />
+<path d="M132 138h94" fill="none" stroke="#9aa2a9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><circle cx="168.0" cy="138.0" r="6" fill="#ffffff" stroke="#4c7d8e" stroke-width="2.5" />
+</g></g>
+<g transform="translate(14 174) scale(0.76) skewY(5)"><g class="float f1">
+<rect x="10" y="18" width="228" height="160" rx="14" fill="#2b2f33" stroke="none" stroke-width="1" opacity="0.2" filter="url(#soft)"/>
+<rect x="0" y="0" width="248" height="174" rx="14" fill="url(#card)" stroke="#dfe3e6" stroke-width="1.5" />
+<path d="M-5 17V-5H17M231 -5H253V17M253 157V179H231M17 179H-5V157" fill="none" stroke="#4c7d8e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="16" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#33383c" text-anchor="start">Game 1 · Dinosaur</text>
+<text x="16" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#7d848a" text-anchor="start">Assemble the skeleton</text>
+<path d="M22 66q6 -16 30 -10l6 12l-20 8l-14 -2zM38 66l16 2" fill="none" stroke="#9aa2a9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M56 68Q78 90 100 82T150 88" fill="none" stroke="#9aa2a9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M80 85q-7 16 2 30" fill="none" stroke="#9aa2a9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92 85q-7 16 2 30" fill="none" stroke="#9aa2a9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M104 85q-7 16 2 30" fill="none" stroke="#9aa2a9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M116 85q-7 16 2 30" fill="none" stroke="#9aa2a9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M128 85q-7 16 2 30" fill="none" stroke="#9aa2a9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M112 88l8 26l-8 22h12" fill="none" stroke="#9aa2a9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M134 88l8 26l-8 22h12" fill="none" stroke="#9aa2a9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="164" y="72" width="66" height="40" rx="8" fill="none" stroke="#4c7d8e" stroke-width="1.8" stroke-dasharray="5 5"/>
+<path d="M172 88q24 2 50 16" fill="none" stroke="#4c7d8e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M179 85.0l-2 10" fill="none" stroke="#4c7d8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M188 87.4l-2 10" fill="none" stroke="#4c7d8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M197 89.8l-2 10" fill="none" stroke="#4c7d8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M206 92.2l-2 10" fill="none" stroke="#4c7d8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M215 94.6l-2 10" fill="none" stroke="#4c7d8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M176 126q-14 8 -24 -8M152 118l0 10M152 118l10 1" fill="none" stroke="#4c7d8e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+</g></g>
+<g transform="translate(14 314) scale(0.76) skewY(5)"><g class="float f2">
+<rect x="10" y="18" width="228" height="160" rx="14" fill="#2b2f33" stroke="none" stroke-width="1" opacity="0.2" filter="url(#soft)"/>
+<rect x="0" y="0" width="248" height="174" rx="14" fill="url(#card)" stroke="#dfe3e6" stroke-width="1.5" />
+<path d="M-5 17V-5H17M231 -5H253V17M253 157V179H231M17 179H-5V157" fill="none" stroke="#4c7d8e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="16" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#33383c" text-anchor="start">Game 2 · Piano</text>
+<text x="16" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#7d848a" text-anchor="start">Decode the score, play it</text>
+<rect x="24" y="46" width="200" height="32" rx="6" fill="#ffffff" stroke="#bfc6cc" stroke-width="1.5" />
+<rect x="36" y="54" width="22" height="6" rx="3" fill="#4c7d8e" stroke="none" stroke-width="1" />
+<rect x="66" y="64" width="16" height="6" rx="3" fill="#4c7d8e" stroke="none" stroke-width="1" />
+<rect x="90" y="58" width="30" height="6" rx="3" fill="#4c7d8e" stroke="none" stroke-width="1" />
+<rect x="128" y="68" width="18" height="6" rx="3" fill="#4c7d8e" stroke="none" stroke-width="1" />
+<rect x="154" y="54" width="16" height="6" rx="3" fill="#4c7d8e" stroke="none" stroke-width="1" />
+<rect x="178" y="62" width="32" height="6" rx="3" fill="#4c7d8e" stroke="none" stroke-width="1" />
+<rect x="24" y="90" width="20" height="56" rx="2" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.5" />
+<rect x="44" y="90" width="20" height="56" rx="2" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.5" />
+<rect x="64" y="90" width="20" height="56" rx="2" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.5" />
+<rect x="84" y="90" width="20" height="56" rx="2" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.5" />
+<rect x="104" y="90" width="20" height="56" rx="2" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.5" />
+<rect x="124" y="90" width="20" height="56" rx="2" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.5" />
+<rect x="144" y="90" width="20" height="56" rx="2" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.5" />
+<rect x="164" y="90" width="20" height="56" rx="2" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.5" />
+<rect x="184" y="90" width="20" height="56" rx="2" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.5" />
+<rect x="204" y="90" width="20" height="56" rx="2" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.5" />
+<rect x="37" y="90" width="14" height="33" rx="2" fill="#33383c" stroke="none" stroke-width="1" />
+<rect x="57" y="90" width="14" height="33" rx="2" fill="#33383c" stroke="none" stroke-width="1" />
+<rect x="97" y="90" width="14" height="33" rx="2" fill="#33383c" stroke="none" stroke-width="1" />
+<rect x="117" y="90" width="14" height="33" rx="2" fill="#33383c" stroke="none" stroke-width="1" />
+<rect x="137" y="90" width="14" height="33" rx="2" fill="#33383c" stroke="none" stroke-width="1" />
+<rect x="177" y="90" width="14" height="33" rx="2" fill="#33383c" stroke="none" stroke-width="1" />
+<rect x="197" y="90" width="14" height="33" rx="2" fill="#33383c" stroke="none" stroke-width="1" />
+<text x="34" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#4c7d8e" text-anchor="middle">1</text>
+<text x="74" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#4c7d8e" text-anchor="middle">3</text>
+<text x="114" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#4c7d8e" text-anchor="middle">5</text>
+<text x="174" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#4c7d8e" text-anchor="middle">1</text>
+</g></g>
+<g transform="translate(597 51) scale(0.76) skewY(-5)"><g class="float f3">
+<rect x="10" y="18" width="228" height="160" rx="14" fill="#2b2f33" stroke="none" stroke-width="1" opacity="0.2" filter="url(#soft)"/>
+<rect x="0" y="0" width="248" height="174" rx="14" fill="url(#card)" stroke="#dfe3e6" stroke-width="1.5" />
+<path d="M-5 17V-5H17M231 -5H253V17M253 157V179H231M17 179H-5V157" fill="none" stroke="#4c7d8e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="16" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#33383c" text-anchor="start">Game 3 · Laser</text>
+<text x="16" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#7d848a" text-anchor="start">Rotate planes to free a cell</text>
+<text x="232" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#7d848a" text-anchor="end">+ compass</text>
+<polygon points="43.0,72.0 69.0,62.0 69.0,120.0 43.0,130.0" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.8" stroke-linejoin="round" />
+<polygon points="101.0,60.0 127.0,70.0 127.0,148.0 101.0,138.0" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.8" stroke-linejoin="round" />
+<polygon points="153.0,72.0 179.0,62.0 179.0,120.0 153.0,130.0" fill="#ffffff" stroke="#9aa2a9" stroke-width="1.8" stroke-linejoin="round" />
+<path d="M18 120L56 90L114 116L166 80L208 96" fill="none" stroke="#4c7d8e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="212.0" cy="98.0" r="20" fill="none" stroke="#4c7d8e" stroke-width="2" />
+<circle cx="212.0" cy="98.0" r="12" fill="none" stroke="#4c7d8e" stroke-width="2" />
+<circle cx="212.0" cy="98.0" r="4" fill="none" stroke="#4c7d8e" stroke-width="2" />
+</g></g>
+<g transform="translate(597 191) scale(0.76) skewY(-5)"><g class="float f4">
+<rect x="10" y="18" width="228" height="160" rx="14" fill="#2b2f33" stroke="none" stroke-width="1" opacity="0.2" filter="url(#soft)"/>
+<rect x="0" y="0" width="248" height="174" rx="14" fill="url(#card)" stroke="#dfe3e6" stroke-width="1.5" />
+<path d="M-5 17V-5H17M231 -5H253V17M253 157V179H231M17 179H-5V157" fill="none" stroke="#4c7d8e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="16" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#33383c" text-anchor="start">Game X · Lock</text>
+<text x="16" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#7d848a" text-anchor="start">Unlock it: compass plate</text>
+<text x="232" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#7d848a" text-anchor="end">hidden</text>
+<circle cx="90.0" cy="96.0" r="48" fill="#ffffff" stroke="#9aa2a9" stroke-width="2.5" /><circle cx="90.0" cy="96.0" r="30" fill="none" stroke="#bfc6cc" stroke-width="1.5" />
+<circle cx="129.0" cy="96.0" r="4.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<circle cx="117.6" cy="123.6" r="4.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<circle cx="90.0" cy="135.0" r="4.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<circle cx="62.4" cy="123.6" r="4.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<circle cx="51.0" cy="96.0" r="4.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<circle cx="62.4" cy="68.4" r="4.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<circle cx="90.0" cy="57.0" r="4.5" fill="#4c7d8e" stroke="none" stroke-width="1" />
+<circle cx="117.6" cy="68.4" r="4.5" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<path d="M90 78v36M72 96h36M78 112l12 -16l12 16" fill="none" stroke="#9aa2a9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="83.0,38.0 97.0,38.0 90.0,49.0" fill="#4c7d8e" stroke="none" stroke-width="1" stroke-linejoin="round" />
+<rect x="164" y="88" width="46" height="38" rx="7" fill="#ffffff" stroke="#4c7d8e" stroke-width="2.5" />
+<path d="M173 88v-10a14 14 0 0 1 28 0v10" fill="none" stroke="#4c7d8e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="187.0" cy="107.0" r="5" fill="#4c7d8e" stroke="none" stroke-width="1" />
+</g></g>
+<g transform="translate(597 331) scale(0.76) skewY(-5)"><g class="float f5">
+<rect x="10" y="18" width="228" height="160" rx="14" fill="#2b2f33" stroke="none" stroke-width="1" opacity="0.2" filter="url(#soft)"/>
+<rect x="0" y="0" width="248" height="174" rx="14" fill="url(#card)" stroke="#dfe3e6" stroke-width="1.5" />
+<path d="M-5 17V-5H17M231 -5H253V17M253 157V179H231M17 179H-5V157" fill="none" stroke="#4c7d8e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="16" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#33383c" text-anchor="start">Game Y · Gallery</text>
+<text x="16" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#7d848a" text-anchor="start">Glasses reveal the pointer</text>
+<text x="232" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#7d848a" text-anchor="end">hidden</text>
+<rect x="22" y="48" width="100" height="90" rx="4" fill="#ffffff" stroke="#9aa2a9" stroke-width="5" />
+<clipPath id="half"><rect x="72" y="52" width="46" height="82" rx="0" fill="#000" stroke="none" stroke-width="1" /></clipPath>
+<path d="M26 120l28 -38l18 22l16 -18l30 34v14h-92z" fill="#9aa2a9" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><circle cx="98.0" cy="72.0" r="9" fill="#9aa2a9" stroke="none" stroke-width="1" />
+<g clip-path="url(#half)"><path d="M26 120l28 -38l18 22l16 -18l30 34v14h-92z" fill="#4c7d8e" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><circle cx="98.0" cy="72.0" r="9" fill="#4c7d8e" stroke="none" stroke-width="1" /></g>
+<path d="M72 52v82" fill="none" stroke="#9aa2a9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<circle cx="160.0" cy="98.0" r="19" fill="#4c7d8e" stroke="#9aa2a9" stroke-width="3" fill-opacity="0.25"/>
+<circle cx="208.0" cy="98.0" r="19" fill="#4c7d8e" stroke="#9aa2a9" stroke-width="3" fill-opacity="0.25"/>
+<path d="M179 95q5 -8 10 0M141 94l-9 -10M227 94l9 -10" fill="none" stroke="#9aa2a9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g></g>
+</svg>

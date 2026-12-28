@@ -13,7 +13,7 @@ links:
 
 *Unity, AR Plane Manager* · Internship demo, 2025 · Veer VR, Shenzhen
 
-{% include project-figure.html src="spatial-window/cover.svg" alt="Illustration of a virtual window placed on a room wall" caption="Illustration, not a screenshot" %}
+{% include project-figure.html src="spatial-window/cover.svg" alt="Illustration of virtual windows on a wall and floor, beside diagrams of resizing, scene switching and stencil masking" caption="Illustration, not a screenshot" %}
 
 A spatially aware virtual window system built during my game development internship.
 

@@ -18,9 +18,10 @@ author_profile: true
 {% if job.note %}<p class="experience__note">{{ job.note }}</p>{% endif %}
 {% if job.bullets %}<ul class="experience__bullets">{% for bullet in job.bullets %}<li>{{ bullet }}</li>{% endfor %}</ul>{% endif %}
 {% if job.tech %}<ul class="experience__tags">{% for tag in job.tech %}<li>{{ tag }}</li>{% endfor %}</ul>{% endif %}
-{% if job.projects or job.links %}<div class="experience__projects">
+{% if job.projects or job.links or job.cover %}<div class="experience__projects{% if job.showcase %} experience__projects--showcase{% endif %}">
+{% if job.cover %}<a class="experience__project" href="{{ job.cover | prepend: base_path }}"><img src="{{ job.cover | prepend: base_path }}" alt="{{ job.cover_alt }}" loading="lazy"><span>{{ job.cover_label }} <small>Illustration</small></span></a>{% endif %}
 {% for link in job.projects %}{% assign project = site.portfolio | where: "permalink", link | first %}
-<a class="experience__project" href="{{ project.url | prepend: base_path }}">{% if project.image %}<img src="{{ project.image | prepend: base_path }}" alt="" loading="lazy">{% endif %}<span>{{ project.title | split: " (" | first | split: ":" | first }} →</span></a>
+<a class="experience__project" href="{{ project.url | prepend: base_path }}">{% if project.image %}<img src="{{ project.image | prepend: base_path }}" alt="" loading="lazy">{% endif %}<span>{{ project.title | split: " (" | first | split: ":" | first }} →{% if job.showcase %} <small>Illustration</small>{% endif %}</span></a>
 {% endfor %}
 {% for link in job.links %}
 <a class="experience__project experience__project--text" href="{{ link.url | prepend: base_path }}"><span>{{ link.label }} →</span></a>
