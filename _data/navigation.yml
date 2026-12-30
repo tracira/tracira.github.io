@@ -10,5 +10,8 @@ main:
   - title: "Publications"
     url: /publications/
 
+  - title: "Notes"
+    url: /notes/
+
   - title: "Resume"
     url: /resume/

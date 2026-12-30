@@ -117,6 +117,9 @@ collections:
   portfolio:
     output: true
     permalink: /:collection/:path/
+  notes:
+    output: true
+    permalink: /:collection/:path/
 
 defaults:
   - scope:
@@ -134,6 +137,12 @@ defaults:
   - scope:
       path: ""
       type: portfolio
+    values:
+      layout: single
+      author_profile: true
+  - scope:
+      path: ""
+      type: notes
     values:
       layout: single
       author_profile: true

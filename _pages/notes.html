@@ -1,0 +1,18 @@
+---
+layout: archive
+title: "Notes"
+permalink: /notes/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% assign groups = site.notes | group_by: "topic" %}
+{% for group in groups %}
+<h2>{{ group.name }}</h2>
+<ul>
+{% for note in group.items %}
+<li><a href="{{ note.url | prepend: base_path }}">{{ note.title }}</a><br><small>{{ note.excerpt | markdownify | strip_html | strip }}</small></li>
+{% endfor %}
+</ul>
+{% endfor %}
