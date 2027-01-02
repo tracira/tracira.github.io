@@ -22,12 +22,12 @@
   location: "Shenzhen, China"
   dates: "Jun. 2025 – Aug. 2025"
   bullets:
-    - "Engineered VR golf mechanics in Unity/C# with OpenXR, covering club adjustment, ball physics, and procedural hole generation, so that every round is played on a freshly generated course layout with varied terrain and hole placement"
-    - "Diagnosed a production issue reported through user support tickets where high-speed VR golf shots bypassed collision detection, fixing it via Rigidbody MovePosition with CCD to ensure stable physics at any shot speed"
-    - "Built a Snap system with state machine workflow mechanism, serializing layouts to JSON and streaming via Addressables, so that saved layouts load on demand instead of all being bundled and loaded at startup"
+    - "Developed a VR/MR-switchable golf game in Unity/C# on the Marble framework with preset levels and a sandbox editor, adding height-adaptive club length, ball speed decay, Boolean mesh cutting for holes, and object pooling for fallen balls"
+    - "Engineered a level editing system that combines raycast placement with state machine-driven track snapping and persists module transforms through a JSON serialization layer, supporting operation-history undo and runtime collider merging for performance"
+    - "Diagnosed a user-reported bug where the club passed through the ball on fast swings, fixing it by tracking the club head with a separate Rigidbody that uses continuous collision detection and MovePosition updates"
     - "Collaborated cross-functionally in Agile/Scrum sprints with designers and testers, iterating on gameplay from playtesting feedback and design reviews to refine game feel, difficulty, and controls before each sprint build"
     - "Built a virtual window demo with AR Plane Manager and stencil masks: players place, resize and switch 3D scenes on real surfaces with controller raycasts"
-  tech: [Unity, C#, OpenXR, Addressables, CCD]
+  tech: [Unity, C#, OpenXR]
   projects:
     - /portfolio/vr-golf/
     - /portfolio/spatial-window/

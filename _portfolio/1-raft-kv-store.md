@@ -22,9 +22,9 @@ links:
 
 ## What it does
 
-* Implemented Raft in C++20 with leader election, log replication and quorum commit, routing reads and writes through the log to a skip list state machine over a custom RPC layer built on Protobuf, muduo and TCP
+* Implemented Raft consensus in C++20 (leader election, log replication, quorum commit, snapshot-based log truncation) over a custom Protobuf RPC layer on a 3-node emulated Docker cluster, serving Put, Get and Append operations
 * Replicated log entries immediately in per-follower batches instead of waiting for heartbeats and made request handling asynchronous, boosting throughput 15x to 2,500 ops/s and cutting p99 latency from 154 ms to 8 ms at 16 concurrent clients
-* Built a Docker test harness that uses kill -9 to crash the leader of a 3-node cluster, measuring a median failover time of 375 ms over 20 trials and finding no stale reads in 5 runs under load
+* Built a Docker test harness that crashes the leader with kill -9, restoring writes within 500 ms in all 20 failover trials and finding no stale reads in 5 runs under concurrent load
 * Built a web console for a live 3-node cluster to freeze or shut down any server, follow each server's log and search the skip list
 
 ## Benchmark

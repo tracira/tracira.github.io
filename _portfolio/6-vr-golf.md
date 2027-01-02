@@ -6,13 +6,13 @@ pinned: true
 permalink: /portfolio/vr-golf/
 image: /images/projects/vr-golf/cover.svg
 excerpt: "A golf game that switches between VR and mixed reality, where players can build their own tracks."
-tech: [Unity, C#, OpenXR, Addressables]
+tech: [Unity, C#, OpenXR]
 links:
   - label: Reference video
     url: https://www.youtube.com/watch?v=kdhcdAkITI4&t=330s
 ---
 
-*Unity, C#, OpenXR, Addressables, CCD* · Jun. – Aug. 2025 · Veer VR, Shenzhen
+*Unity, C#, OpenXR* · Jun. – Aug. 2025 · Veer VR, Shenzhen
 
 {% include project-figure.html src="vr-golf/cover.svg" alt="Illustration of a mini golf course on two levels, a track piece being snapped into place and a headset" caption="Illustration, not a screenshot" %}
 
@@ -33,8 +33,8 @@ Footage of the project itself is confidential. This review of Walkabout Mini Gol
 
 ## What I worked on
 
-* Golf mechanics in Unity/C#: club adjustment, ball physics and procedural hole generation
-* Fixed a production issue where high-speed shots got past collision detection, using Rigidbody `MovePosition` with continuous collision detection
-* A snap system driven by a state machine, saving layouts as JSON and streaming them with Addressables so they load on demand
+* Golf mechanics in Unity/C# on the Marble framework: height-adaptive club length, ball speed decay, Boolean mesh cutting for holes and object pooling for fallen balls
+* A level editing system with raycast placement and state machine-driven track snapping, saving module transforms as JSON, with operation-history undo and runtime collider merging
+* Fixed a user-reported bug where the club passed through the ball on fast swings, by tracking the club head with a separate Rigidbody that uses continuous collision detection and `MovePosition` updates
 * Profiled frame bottlenecks and reduced frame congestion at peak load in the MR modes
 * Iterated on game feel, difficulty and controls with designers and testers in Agile sprints
